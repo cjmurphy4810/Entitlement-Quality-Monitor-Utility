@@ -275596,5 +275596,233 @@
     "workflow_state": "open",
     "workflow_history": [],
     "appian_case_id": null
+  },
+  {
+    "id": "VIO-11374",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-11-28T23:12:39.089854Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04623",
+    "explanation": "Employee role 'operations' not in entitlement.acceptable_roles ['customer'].",
+    "evidence": {
+      "employee_id": "EMP-01590",
+      "employee_role": "operations",
+      "entitlement_id": "ENT-00134",
+      "acceptable_roles": [
+        "customer"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11375",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-11-28T23:12:39.091393Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04624",
+    "explanation": "Employee role 'operations' not in entitlement.acceptable_roles ['business_user'].",
+    "evidence": {
+      "employee_id": "EMP-00471",
+      "employee_role": "operations",
+      "entitlement_id": "ENT-00305",
+      "acceptable_roles": [
+        "business_user"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11376",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-11-28T23:12:43.028493Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04623",
+    "explanation": "Employee division 'finance' does not match entitlement division 'tech_dev'.",
+    "evidence": {
+      "employee_id": "EMP-01590",
+      "employee_division": "finance",
+      "entitlement_id": "ENT-00134",
+      "entitlement_division": "tech_dev"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11377",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-11-28T23:12:43.030411Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04624",
+    "explanation": "Employee division 'cyber_tech' does not match entitlement division 'legal_compliance'.",
+    "evidence": {
+      "employee_id": "EMP-00471",
+      "employee_division": "cyber_tech",
+      "entitlement_id": "ENT-00305",
+      "entitlement_division": "legal_compliance"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11378",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-11-28T23:12:43.081208Z",
+    "target_type": "assignment",
+    "target_id": "ASN-00413",
+    "explanation": "Terminated employee EMP-00204 (Jorge Mercado) still holds active assignment ASN-00413.",
+    "evidence": {
+      "employee_id": "EMP-00204",
+      "terminated_at": "2026-11-28T23:12:36.191985+00:00",
+      "entitlement_id": "ENT-00070"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11379",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-11-28T23:12:43.204661Z",
+    "target_type": "assignment",
+    "target_id": "ASN-01162",
+    "explanation": "Terminated employee EMP-00204 (Jorge Mercado) still holds active assignment ASN-01162.",
+    "evidence": {
+      "employee_id": "EMP-00204",
+      "terminated_at": "2026-11-28T23:12:36.191985+00:00",
+      "entitlement_id": "ENT-00149"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11380",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-11-28T23:12:43.296402Z",
+    "target_type": "assignment",
+    "target_id": "ASN-01532",
+    "explanation": "Terminated employee EMP-00204 (Jorge Mercado) still holds active assignment ASN-01532.",
+    "evidence": {
+      "employee_id": "EMP-00204",
+      "terminated_at": "2026-11-28T23:12:36.191985+00:00",
+      "entitlement_id": "ENT-00164"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11381",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-11-28T23:12:43.448116Z",
+    "target_type": "assignment",
+    "target_id": "ASN-02107",
+    "explanation": "Terminated employee EMP-00204 (Jorge Mercado) still holds active assignment ASN-02107.",
+    "evidence": {
+      "employee_id": "EMP-00204",
+      "terminated_at": "2026-11-28T23:12:36.191985+00:00",
+      "entitlement_id": "ENT-00284"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11382",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-11-28T23:12:44.173868Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04623",
+    "explanation": "Terminated employee EMP-01590 (Joseph Massey) still holds active assignment ASN-04623.",
+    "evidence": {
+      "employee_id": "EMP-01590",
+      "terminated_at": "2026-08-25T20:53:26.323793+00:00",
+      "entitlement_id": "ENT-00134"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11383",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-11-28T23:12:44.174942Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04624",
+    "explanation": "Terminated employee EMP-00471 (Erica Johnson) still holds active assignment ASN-04624.",
+    "evidence": {
+      "employee_id": "EMP-00471",
+      "terminated_at": "2026-08-16T16:48:20.609377+00:00",
+      "entitlement_id": "ENT-00305"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
   }
 ]

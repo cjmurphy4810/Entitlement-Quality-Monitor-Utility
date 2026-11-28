@@ -4918,7 +4918,7 @@
     "email": "emp-00204@example.com",
     "current_role": "operations",
     "current_division": "tech_dev",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_user",
@@ -4941,7 +4941,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-05-05T11:15:00.316942Z",
-    "terminated_at": null
+    "terminated_at": "2026-11-28T23:12:36.191985Z"
   },
   {
     "id": "EMP-00205",
@@ -48759,6 +48759,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-11-28T17:53:50.277004Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02323",
+    "full_name": "Raymond Reyes",
+    "email": "emp-02323@example.com",
+    "current_role": "customer",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "business_dev",
+        "started_at": "2026-11-28T23:12:36.191985Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-28T23:12:36.191985Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02324",
+    "full_name": "Justin Bernard",
+    "email": "emp-02324@example.com",
+    "current_role": "business_user",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "business_ops",
+        "started_at": "2026-11-28T23:12:36.191985Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-28T23:12:36.191985Z",
     "terminated_at": null
   }
 ]
