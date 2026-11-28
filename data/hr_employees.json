@@ -48722,5 +48722,43 @@
     "manager_id": null,
     "hired_at": "2026-11-28T09:40:33.183326Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02321",
+    "full_name": "Dylan Torres",
+    "email": "emp-02321@example.com",
+    "current_role": "operations",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "business_ops",
+        "started_at": "2026-11-28T17:53:50.277004Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-28T17:53:50.277004Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02322",
+    "full_name": "Jose Green",
+    "email": "emp-02322@example.com",
+    "current_role": "customer",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "tech_dev",
+        "started_at": "2026-11-28T17:53:50.277004Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-28T17:53:50.277004Z",
+    "terminated_at": null
   }
 ]
