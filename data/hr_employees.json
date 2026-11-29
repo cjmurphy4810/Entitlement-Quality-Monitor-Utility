@@ -48823,5 +48823,43 @@
     "manager_id": null,
     "hired_at": "2026-11-29T03:52:02.014860Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02326",
+    "full_name": "Julie Matthews",
+    "email": "emp-02326@example.com",
+    "current_role": "operations",
+    "current_division": "legal_compliance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "legal_compliance",
+        "started_at": "2026-11-29T12:51:09.080785Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-29T12:51:09.080785Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02327",
+    "full_name": "Jacob Hunt Jr.",
+    "email": "emp-02327@example.com",
+    "current_role": "developer",
+    "current_division": "finance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "finance",
+        "started_at": "2026-11-29T12:51:09.080785Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-29T12:51:09.080785Z",
+    "terminated_at": null
   }
 ]
