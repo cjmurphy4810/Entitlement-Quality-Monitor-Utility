@@ -48861,5 +48861,43 @@
     "manager_id": null,
     "hired_at": "2026-11-29T12:51:09.080785Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02328",
+    "full_name": "Kristin Leonard",
+    "email": "emp-02328@example.com",
+    "current_role": "operations",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "cyber_tech",
+        "started_at": "2026-11-29T21:04:43.096740Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-29T21:04:43.096740Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02329",
+    "full_name": "Victoria Greene",
+    "email": "emp-02329@example.com",
+    "current_role": "operations",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "tech_ops",
+        "started_at": "2026-11-29T21:04:43.096740Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-11-29T21:04:43.096740Z",
+    "terminated_at": null
   }
 ]
