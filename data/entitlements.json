@@ -10832,5 +10832,21 @@
     "sod_tags": [],
     "created_at": "2026-11-26T15:32:52.205998Z",
     "updated_at": "2026-11-26T15:32:52.205998Z"
+  },
+  {
+    "id": "ENT-00698",
+    "name": "new entitlement ENT-00698",
+    "pbl_description": "Provides standard access to a system for authorized users.",
+    "access_tier": 3,
+    "acceptable_roles": [
+      "customer"
+    ],
+    "division": "legal_compliance",
+    "linked_resource_ids": [
+      "RES-00286"
+    ],
+    "sod_tags": [],
+    "created_at": "2026-11-29T03:52:02.014860Z",
+    "updated_at": "2026-11-29T03:52:02.014860Z"
   }
 ]
