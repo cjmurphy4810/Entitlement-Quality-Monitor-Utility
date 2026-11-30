@@ -276072,5 +276072,137 @@
     "workflow_state": "open",
     "workflow_history": [],
     "appian_case_id": null
+  },
+  {
+    "id": "VIO-11394",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-11-30T02:49:20.615123Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04632",
+    "explanation": "Employee role 'business_user' not in entitlement.acceptable_roles ['customer'].",
+    "evidence": {
+      "employee_id": "EMP-02239",
+      "employee_role": "business_user",
+      "entitlement_id": "ENT-00632",
+      "acceptable_roles": [
+        "customer"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11395",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-11-30T02:49:23.425257Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04632",
+    "explanation": "Employee division 'cyber_tech' does not match entitlement division 'business_ops'.",
+    "evidence": {
+      "employee_id": "EMP-02239",
+      "employee_division": "cyber_tech",
+      "entitlement_id": "ENT-00632",
+      "entitlement_division": "business_ops"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11396",
+    "rule_id": "HR-03",
+    "rule_name": "Legacy entitlement after role change",
+    "severity": "high",
+    "detected_at": "2026-11-30T02:49:23.430945Z",
+    "target_type": "assignment",
+    "target_id": "ASN-01013",
+    "explanation": "Assignment was appropriate under prior role(s) but employee's current role is 'business_analyst'. Last role change was 2026-10-31T00:21:26.621040+00:00.",
+    "evidence": {
+      "employee_id": "EMP-00327",
+      "current_role": "business_analyst",
+      "prior_roles": [
+        "operations",
+        "customer"
+      ],
+      "last_role_change_at": "2026-10-31T00:21:26.621040+00:00",
+      "granted_at": "2026-05-31T10:09:52.968366+00:00"
+    },
+    "recommended_action": "route_to_user_manager",
+    "suggested_fix": {
+      "_action": "delete_assignment",
+      "_note": "Manager should confirm before revocation."
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11397",
+    "rule_id": "HR-03",
+    "rule_name": "Legacy entitlement after role change",
+    "severity": "high",
+    "detected_at": "2026-11-30T02:49:23.433498Z",
+    "target_type": "assignment",
+    "target_id": "ASN-01408",
+    "explanation": "Assignment was appropriate under prior role(s) but employee's current role is 'business_analyst'. Last role change was 2026-10-31T00:21:26.621040+00:00.",
+    "evidence": {
+      "employee_id": "EMP-00327",
+      "current_role": "business_analyst",
+      "prior_roles": [
+        "operations",
+        "customer"
+      ],
+      "last_role_change_at": "2026-10-31T00:21:26.621040+00:00",
+      "granted_at": "2026-06-23T08:25:35.645613+00:00"
+    },
+    "recommended_action": "route_to_user_manager",
+    "suggested_fix": {
+      "_action": "delete_assignment",
+      "_note": "Manager should confirm before revocation."
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11398",
+    "rule_id": "HR-03",
+    "rule_name": "Legacy entitlement after role change",
+    "severity": "high",
+    "detected_at": "2026-11-30T02:49:23.442586Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04108",
+    "explanation": "Assignment was appropriate under prior role(s) but employee's current role is 'business_analyst'. Last role change was 2026-10-31T00:21:26.621040+00:00.",
+    "evidence": {
+      "employee_id": "EMP-00327",
+      "current_role": "business_analyst",
+      "prior_roles": [
+        "operations",
+        "customer"
+      ],
+      "last_role_change_at": "2026-10-31T00:21:26.621040+00:00",
+      "granted_at": "2026-10-01T21:31:24.812992+00:00"
+    },
+    "recommended_action": "route_to_user_manager",
+    "suggested_fix": {
+      "_action": "delete_assignment",
+      "_note": "Manager should confirm before revocation."
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
   }
 ]
