@@ -20616,7 +20616,7 @@
     "email": "emp-00914@example.com",
     "current_role": "customer",
     "current_division": "hr",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "customer",
@@ -20627,7 +20627,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-07-12T22:12:59.363773Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-02T17:09:45.888129Z"
   },
   {
     "id": "EMP-00915",
@@ -48898,6 +48898,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-11-29T21:04:43.096740Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02330",
+    "full_name": "Sandra Ramirez",
+    "email": "emp-02330@example.com",
+    "current_role": "customer",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "cyber_tech",
+        "started_at": "2026-12-02T17:09:45.888129Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-02T17:09:45.888129Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02331",
+    "full_name": "Jonathan Zimmerman",
+    "email": "emp-02331@example.com",
+    "current_role": "developer",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "hr",
+        "started_at": "2026-12-02T17:09:45.888129Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-02T17:09:45.888129Z",
     "terminated_at": null
   }
 ]
