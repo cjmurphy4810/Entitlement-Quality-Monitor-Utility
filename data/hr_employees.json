@@ -25656,14 +25656,20 @@
     "id": "EMP-01156",
     "full_name": "Michael Simmons",
     "email": "emp-01156@example.com",
-    "current_role": "operations",
-    "current_division": "legal_compliance",
+    "current_role": "business_analyst",
+    "current_division": "tech_ops",
     "status": "active",
     "role_history": [
       {
         "role": "operations",
         "division": "legal_compliance",
         "started_at": "2026-07-28T22:32:17.962436Z",
+        "ended_at": "2026-12-05T18:33:25.481241Z"
+      },
+      {
+        "role": "business_analyst",
+        "division": "tech_ops",
+        "started_at": "2026-12-05T18:33:25.481241Z",
         "ended_at": null
       }
     ],
@@ -49100,6 +49106,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-05T09:38:10.511044Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02340",
+    "full_name": "Patricia Cox",
+    "email": "emp-02340@example.com",
+    "current_role": "business_user",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "business_dev",
+        "started_at": "2026-12-05T18:33:25.481241Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-05T18:33:25.481241Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02341",
+    "full_name": "Angela Stanley",
+    "email": "emp-02341@example.com",
+    "current_role": "developer",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "tech_dev",
+        "started_at": "2026-12-05T18:33:25.481241Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-05T18:33:25.481241Z",
     "terminated_at": null
   }
 ]
