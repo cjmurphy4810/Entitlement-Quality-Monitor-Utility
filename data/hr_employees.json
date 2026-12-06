@@ -49145,5 +49145,43 @@
     "manager_id": null,
     "hired_at": "2026-12-05T18:33:25.481241Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02342",
+    "full_name": "Brendan Mccormick",
+    "email": "emp-02342@example.com",
+    "current_role": "business_user",
+    "current_division": "business_sales",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "business_sales",
+        "started_at": "2026-12-06T00:42:23.709222Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-06T00:42:23.709222Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02343",
+    "full_name": "Bryce Bautista Jr.",
+    "email": "emp-02343@example.com",
+    "current_role": "customer",
+    "current_division": "business_sales",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "business_sales",
+        "started_at": "2026-12-06T00:42:23.709222Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-06T00:42:23.709222Z",
+    "terminated_at": null
   }
 ]
