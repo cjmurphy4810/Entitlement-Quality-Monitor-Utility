@@ -29977,14 +29977,20 @@
     "id": "EMP-01367",
     "full_name": "Sarah Alexander",
     "email": "emp-01367@example.com",
-    "current_role": "customer",
-    "current_division": "hr",
+    "current_role": "operations",
+    "current_division": "finance",
     "status": "active",
     "role_history": [
       {
         "role": "customer",
         "division": "hr",
         "started_at": "2026-08-10T16:46:05.744351Z",
+        "ended_at": "2026-12-06T08:26:36.912206Z"
+      },
+      {
+        "role": "operations",
+        "division": "finance",
+        "started_at": "2026-12-06T08:26:36.912206Z",
         "ended_at": null
       }
     ],
@@ -35562,7 +35568,7 @@
     "email": "emp-01646@example.com",
     "current_role": "business_analyst",
     "current_division": "cyber_tech",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_analyst",
@@ -35573,7 +35579,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-20T06:33:50.868835Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-06T08:26:36.912206Z"
   },
   {
     "id": "EMP-01647",
@@ -49182,6 +49188,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-06T00:42:23.709222Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02344",
+    "full_name": "Chris Bradshaw",
+    "email": "emp-02344@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2026-12-06T08:26:36.912206Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-06T08:26:36.912206Z",
     "terminated_at": null
   }
 ]
