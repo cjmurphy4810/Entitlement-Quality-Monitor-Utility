@@ -49208,5 +49208,24 @@
     "manager_id": null,
     "hired_at": "2026-12-06T08:26:36.912206Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02345",
+    "full_name": "Maria Howard",
+    "email": "emp-02345@example.com",
+    "current_role": "customer",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "hr",
+        "started_at": "2026-12-06T17:21:42.217552Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-06T17:21:42.217552Z",
+    "terminated_at": null
   }
 ]
