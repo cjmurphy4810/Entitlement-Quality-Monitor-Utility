@@ -48130,14 +48130,20 @@
     "id": "EMP-02288",
     "full_name": "Daniel Drake",
     "email": "emp-02288@example.com",
-    "current_role": "business_analyst",
-    "current_division": "finance",
+    "current_role": "business_user",
+    "current_division": "business_sales",
     "status": "active",
     "role_history": [
       {
         "role": "business_analyst",
         "division": "finance",
         "started_at": "2026-11-19T05:27:17.418415Z",
+        "ended_at": "2026-12-06T23:30:10.629289Z"
+      },
+      {
+        "role": "business_user",
+        "division": "business_sales",
+        "started_at": "2026-12-06T23:30:10.629289Z",
         "ended_at": null
       }
     ],
@@ -49226,6 +49232,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-06T17:21:42.217552Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02346",
+    "full_name": "Jamie Morris",
+    "email": "emp-02346@example.com",
+    "current_role": "business_user",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "hr",
+        "started_at": "2026-12-06T23:30:10.629289Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-06T23:30:10.629289Z",
     "terminated_at": null
   }
 ]
