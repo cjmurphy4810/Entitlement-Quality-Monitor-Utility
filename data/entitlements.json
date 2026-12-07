@@ -10926,5 +10926,21 @@
     "sod_tags": [],
     "created_at": "2026-12-06T23:30:10.629289Z",
     "updated_at": "2026-12-06T23:30:10.629289Z"
+  },
+  {
+    "id": "ENT-00704",
+    "name": "new entitlement ENT-00704",
+    "pbl_description": "Lets the user do things in the system.",
+    "access_tier": 2,
+    "acceptable_roles": [
+      "developer"
+    ],
+    "division": "tech_dev",
+    "linked_resource_ids": [
+      "RES-00306"
+    ],
+    "sod_tags": [],
+    "created_at": "2026-12-07T04:28:50.937664Z",
+    "updated_at": "2026-12-07T04:28:50.937664Z"
   }
 ]
