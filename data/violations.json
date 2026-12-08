@@ -278622,5 +278622,142 @@
     "workflow_state": "open",
     "workflow_history": [],
     "appian_case_id": null
+  },
+  {
+    "id": "VIO-11491",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-08T04:53:38.645273Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04668",
+    "explanation": "Employee role 'developer' not in entitlement.acceptable_roles ['operations'].",
+    "evidence": {
+      "employee_id": "EMP-00054",
+      "employee_role": "developer",
+      "entitlement_id": "ENT-00340",
+      "acceptable_roles": [
+        "operations"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11492",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-08T04:53:42.443860Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04667",
+    "explanation": "Employee division 'tech_ops' does not match entitlement division 'legal_compliance'.",
+    "evidence": {
+      "employee_id": "EMP-00829",
+      "employee_division": "tech_ops",
+      "entitlement_id": "ENT-00331",
+      "entitlement_division": "legal_compliance"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11493",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-08T04:53:42.445665Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04668",
+    "explanation": "Employee division 'business_ops' does not match entitlement division 'finance'.",
+    "evidence": {
+      "employee_id": "EMP-00054",
+      "employee_division": "business_ops",
+      "entitlement_id": "ENT-00340",
+      "entitlement_division": "finance"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11494",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-08T04:53:42.985546Z",
+    "target_type": "assignment",
+    "target_id": "ASN-02673",
+    "explanation": "Terminated employee EMP-01006 (Lisa Bowman) still holds active assignment ASN-02673.",
+    "evidence": {
+      "employee_id": "EMP-01006",
+      "terminated_at": "2026-12-08T04:53:35.918711+00:00",
+      "entitlement_id": "ENT-00084"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11495",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-08T04:53:43.474653Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04420",
+    "explanation": "Terminated employee EMP-01006 (Lisa Bowman) still holds active assignment ASN-04420.",
+    "evidence": {
+      "employee_id": "EMP-01006",
+      "terminated_at": "2026-12-08T04:53:35.918711+00:00",
+      "entitlement_id": "ENT-00141"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11496",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-08T04:53:43.542970Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04667",
+    "explanation": "Terminated employee EMP-00829 (Phillip Randall) still holds active assignment ASN-04667.",
+    "evidence": {
+      "employee_id": "EMP-00829",
+      "terminated_at": "2026-07-19T15:51:22.108695+00:00",
+      "entitlement_id": "ENT-00331"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
   }
 ]
