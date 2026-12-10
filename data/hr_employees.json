@@ -37347,7 +37347,7 @@
     "email": "emp-01733@example.com",
     "current_role": "customer",
     "current_division": "cyber_tech",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "customer",
@@ -37358,7 +37358,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-22T12:24:17.607178Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-10T21:08:26.636958Z"
   },
   {
     "id": "EMP-01734",
@@ -46425,14 +46425,20 @@
     "id": "EMP-02197",
     "full_name": "Jonathan Herman",
     "email": "emp-02197@example.com",
-    "current_role": "developer",
-    "current_division": "business_ops",
+    "current_role": "business_analyst",
+    "current_division": "tech_ops",
     "status": "active",
     "role_history": [
       {
         "role": "developer",
         "division": "business_ops",
         "started_at": "2026-10-24T17:08:24.304327Z",
+        "ended_at": "2026-12-10T21:08:26.636958Z"
+      },
+      {
+        "role": "business_analyst",
+        "division": "tech_ops",
+        "started_at": "2026-12-10T21:08:26.636958Z",
         "ended_at": null
       }
     ],
@@ -49427,6 +49433,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-10T05:10:58.101754Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02355",
+    "full_name": "Matthew Warren",
+    "email": "emp-02355@example.com",
+    "current_role": "business_user",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "cyber_tech",
+        "started_at": "2026-12-10T21:08:26.636958Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-10T21:08:26.636958Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02356",
+    "full_name": "Tristan Taylor",
+    "email": "emp-02356@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2026-12-10T21:08:26.636958Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-10T21:08:26.636958Z",
     "terminated_at": null
   }
 ]
