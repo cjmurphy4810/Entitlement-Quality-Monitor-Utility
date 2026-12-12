@@ -509,7 +509,7 @@
     "entitlement_id": "ENT-00007",
     "granted_at": "2025-05-12T04:52:59.501678Z",
     "granted_by": "system",
-    "last_certified_at": "2026-08-20T15:05:29.229786Z",
+    "last_certified_at": "2026-12-12T04:00:08.517410Z",
     "active": true
   },
   {
@@ -17627,7 +17627,7 @@
     "entitlement_id": "ENT-00105",
     "granted_at": "2026-07-17T20:00:44.449629Z",
     "granted_by": "system",
-    "last_certified_at": "2026-07-18T18:27:50.259118Z",
+    "last_certified_at": "2026-12-12T04:00:08.517410Z",
     "active": true
   },
   {
@@ -23657,7 +23657,7 @@
     "entitlement_id": "ENT-00064",
     "granted_at": "2026-08-09T18:34:59.343447Z",
     "granted_by": "system",
-    "last_certified_at": "2026-08-16T02:17:55.225531Z",
+    "last_certified_at": "2026-12-12T04:00:08.517410Z",
     "active": true
   },
   {
@@ -29516,7 +29516,7 @@
     "entitlement_id": "ENT-00493",
     "granted_at": "2026-08-21T03:28:25.555523Z",
     "granted_by": "system",
-    "last_certified_at": null,
+    "last_certified_at": "2026-12-12T04:00:08.517410Z",
     "active": true
   },
   {
@@ -29867,7 +29867,7 @@
     "entitlement_id": "ENT-00406",
     "granted_at": "2026-08-21T17:01:35.034304Z",
     "granted_by": "system",
-    "last_certified_at": null,
+    "last_certified_at": "2026-12-12T04:00:08.517410Z",
     "active": true
   },
   {
@@ -42115,6 +42115,15 @@
     "employee_id": "EMP-01689",
     "entitlement_id": "ENT-00090",
     "granted_at": "2026-12-11T10:59:33.395220Z",
+    "granted_by": "system",
+    "last_certified_at": null,
+    "active": true
+  },
+  {
+    "id": "ASN-04681",
+    "employee_id": "EMP-01564",
+    "entitlement_id": "ENT-00361",
+    "granted_at": "2026-12-12T04:00:08.517410Z",
     "granted_by": "system",
     "last_certified_at": null,
     "active": true
