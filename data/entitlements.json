@@ -10942,5 +10942,19 @@
     "sod_tags": [],
     "created_at": "2026-12-07T04:28:50.937664Z",
     "updated_at": "2026-12-07T04:28:50.937664Z"
+  },
+  {
+    "id": "ENT-00705",
+    "name": "new entitlement ENT-00705",
+    "pbl_description": "admin access for whoever needs it",
+    "access_tier": 4,
+    "acceptable_roles": [
+      "operations"
+    ],
+    "division": "tech_ops",
+    "linked_resource_ids": [],
+    "sod_tags": [],
+    "created_at": "2026-12-13T23:57:52.185561Z",
+    "updated_at": "2026-12-13T23:57:52.185561Z"
   }
 ]
