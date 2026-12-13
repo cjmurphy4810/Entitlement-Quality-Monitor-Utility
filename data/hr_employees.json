@@ -49516,5 +49516,24 @@
     "manager_id": null,
     "hired_at": "2026-12-12T19:26:02.756122Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02359",
+    "full_name": "Jamie Kelley DDS",
+    "email": "emp-02359@example.com",
+    "current_role": "operations",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "tech_dev",
+        "started_at": "2026-12-13T08:03:15.338517Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-13T08:03:15.338517Z",
+    "terminated_at": null
   }
 ]
