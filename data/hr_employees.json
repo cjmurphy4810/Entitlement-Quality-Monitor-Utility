@@ -22988,8 +22988,8 @@
     "id": "EMP-01026",
     "full_name": "Crystal Hughes",
     "email": "emp-01026@example.com",
-    "current_role": "business_analyst",
-    "current_division": "tech_dev",
+    "current_role": "developer",
+    "current_division": "hr",
     "status": "active",
     "role_history": [
       {
@@ -23002,6 +23002,12 @@
         "role": "business_analyst",
         "division": "tech_dev",
         "started_at": "2026-08-24T17:55:47.249524Z",
+        "ended_at": "2026-12-15T10:28:17.620181Z"
+      },
+      {
+        "role": "developer",
+        "division": "hr",
+        "started_at": "2026-12-15T10:28:17.620181Z",
         "ended_at": null
       }
     ],
@@ -42605,7 +42611,7 @@
     "email": "emp-01999@example.com",
     "current_role": "business_analyst",
     "current_division": "tech_ops",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_analyst",
@@ -42616,7 +42622,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-09-20T09:55:05.132072Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-15T10:28:17.620181Z"
   },
   {
     "id": "EMP-02000",
@@ -49597,6 +49603,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-14T12:46:51.775285Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02363",
+    "full_name": "David Mclean",
+    "email": "emp-02363@example.com",
+    "current_role": "operations",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "business_dev",
+        "started_at": "2026-12-15T10:28:17.620181Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-15T10:28:17.620181Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02364",
+    "full_name": "Gary Wilson",
+    "email": "emp-02364@example.com",
+    "current_role": "business_analyst",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "cyber_tech",
+        "started_at": "2026-12-15T10:28:17.620181Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-15T10:28:17.620181Z",
     "terminated_at": null
   }
 ]
