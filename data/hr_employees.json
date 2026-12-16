@@ -49642,5 +49642,43 @@
     "manager_id": null,
     "hired_at": "2026-12-15T10:28:17.620181Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02365",
+    "full_name": "Jennifer Mcdonald",
+    "email": "emp-02365@example.com",
+    "current_role": "developer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "tech_ops",
+        "started_at": "2026-12-16T04:49:37.586274Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-16T04:49:37.586274Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02366",
+    "full_name": "Judy Douglas",
+    "email": "emp-02366@example.com",
+    "current_role": "customer",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "business_dev",
+        "started_at": "2026-12-16T04:49:37.586274Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-16T04:49:37.586274Z",
+    "terminated_at": null
   }
 ]
