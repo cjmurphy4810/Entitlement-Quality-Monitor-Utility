@@ -40226,7 +40226,7 @@
     "email": "emp-01876@example.com",
     "current_role": "business_user",
     "current_division": "finance",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_user",
@@ -40237,7 +40237,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-09-03T09:22:03.661411Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-17T20:15:52.427461Z"
   },
   {
     "id": "EMP-01877",
@@ -49748,6 +49748,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-17T15:56:20.181548Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02370",
+    "full_name": "James Cruz",
+    "email": "emp-02370@example.com",
+    "current_role": "developer",
+    "current_division": "business_sales",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "business_sales",
+        "started_at": "2026-12-17T20:15:52.427461Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-17T20:15:52.427461Z",
     "terminated_at": null
   }
 ]
