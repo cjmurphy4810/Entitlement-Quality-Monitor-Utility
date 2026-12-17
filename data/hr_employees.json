@@ -49768,5 +49768,24 @@
     "manager_id": null,
     "hired_at": "2026-12-17T20:15:52.427461Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02371",
+    "full_name": "Matthew Pittman",
+    "email": "emp-02371@example.com",
+    "current_role": "customer",
+    "current_division": "legal_compliance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "legal_compliance",
+        "started_at": "2026-12-17T23:44:27.945822Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-17T23:44:27.945822Z",
+    "terminated_at": null
   }
 ]
