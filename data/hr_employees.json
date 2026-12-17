@@ -13477,7 +13477,7 @@
     "email": "emp-00585@example.com",
     "current_role": "business_analyst",
     "current_division": "tech_ops",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_analyst",
@@ -13488,7 +13488,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-06-08T22:21:29.892870Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-17T15:56:20.181548Z"
   },
   {
     "id": "EMP-00586",
@@ -23245,14 +23245,20 @@
     "id": "EMP-01037",
     "full_name": "Kathleen Yates",
     "email": "emp-01037@example.com",
-    "current_role": "business_analyst",
-    "current_division": "tech_dev",
+    "current_role": "operations",
+    "current_division": "business_ops",
     "status": "active",
     "role_history": [
       {
         "role": "business_analyst",
         "division": "tech_dev",
         "started_at": "2026-07-20T20:16:12.068037Z",
+        "ended_at": "2026-12-17T15:56:20.181548Z"
+      },
+      {
+        "role": "operations",
+        "division": "business_ops",
+        "started_at": "2026-12-17T15:56:20.181548Z",
         "ended_at": null
       }
     ],
@@ -49723,6 +49729,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-17T09:15:25.883887Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02369",
+    "full_name": "Anthony Cooke",
+    "email": "emp-02369@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_ops",
+        "started_at": "2026-12-17T15:56:20.181548Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-17T15:56:20.181548Z",
     "terminated_at": null
   }
 ]
