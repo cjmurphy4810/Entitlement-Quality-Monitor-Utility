@@ -280497,5 +280497,168 @@
     "workflow_state": "open",
     "workflow_history": [],
     "appian_case_id": null
+  },
+  {
+    "id": "VIO-11569",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-17T09:15:27.429774Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04699",
+    "explanation": "Employee role 'developer' not in entitlement.acceptable_roles ['business_analyst'].",
+    "evidence": {
+      "employee_id": "EMP-01259",
+      "employee_role": "developer",
+      "entitlement_id": "ENT-00707",
+      "acceptable_roles": [
+        "business_analyst"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11570",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-17T09:15:27.430544Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04700",
+    "explanation": "Employee role 'developer' not in entitlement.acceptable_roles ['business_analyst'].",
+    "evidence": {
+      "employee_id": "EMP-00294",
+      "employee_role": "developer",
+      "entitlement_id": "ENT-00391",
+      "acceptable_roles": [
+        "business_analyst"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11571",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-17T09:15:28.739225Z",
+    "target_type": "assignment",
+    "target_id": "ASN-03509",
+    "explanation": "Employee division 'business_ops' does not match entitlement division 'tech_ops'.",
+    "evidence": {
+      "employee_id": "EMP-01522",
+      "employee_division": "business_ops",
+      "entitlement_id": "ENT-00147",
+      "entitlement_division": "tech_ops"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11572",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-17T09:15:29.675744Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04699",
+    "explanation": "Employee division 'business_sales' does not match entitlement division 'hr'.",
+    "evidence": {
+      "employee_id": "EMP-01259",
+      "employee_division": "business_sales",
+      "entitlement_id": "ENT-00707",
+      "entitlement_division": "hr"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11573",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-17T09:15:29.676721Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04700",
+    "explanation": "Employee division 'tech_ops' does not match entitlement division 'business_dev'.",
+    "evidence": {
+      "employee_id": "EMP-00294",
+      "employee_division": "tech_ops",
+      "entitlement_id": "ENT-00391",
+      "entitlement_division": "business_dev"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11574",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-17T09:15:30.291923Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04699",
+    "explanation": "Terminated employee EMP-01259 (Scott Munoz) still holds active assignment ASN-04699.",
+    "evidence": {
+      "employee_id": "EMP-01259",
+      "terminated_at": "2026-10-15T22:53:26.429893+00:00",
+      "entitlement_id": "ENT-00707"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11575",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-17T09:15:30.292445Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04700",
+    "explanation": "Terminated employee EMP-00294 (Angela Martinez) still holds active assignment ASN-04700.",
+    "evidence": {
+      "employee_id": "EMP-00294",
+      "terminated_at": "2026-05-21T11:47:54.123803+00:00",
+      "entitlement_id": "ENT-00391"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
   }
 ]

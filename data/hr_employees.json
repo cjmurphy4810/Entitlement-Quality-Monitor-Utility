@@ -33162,14 +33162,20 @@
     "id": "EMP-01522",
     "full_name": "Stephanie Williams",
     "email": "emp-01522@example.com",
-    "current_role": "developer",
-    "current_division": "tech_ops",
+    "current_role": "business_user",
+    "current_division": "business_ops",
     "status": "active",
     "role_history": [
       {
         "role": "developer",
         "division": "tech_ops",
         "started_at": "2026-08-16T10:15:33.543595Z",
+        "ended_at": "2026-12-17T09:15:25.883887Z"
+      },
+      {
+        "role": "business_user",
+        "division": "business_ops",
+        "started_at": "2026-12-17T09:15:25.883887Z",
         "ended_at": null
       }
     ],
@@ -49698,6 +49704,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-17T02:57:00.783146Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02368",
+    "full_name": "Rose Smith",
+    "email": "emp-02368@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2026-12-17T09:15:25.883887Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-17T09:15:25.883887Z",
     "terminated_at": null
   }
 ]
