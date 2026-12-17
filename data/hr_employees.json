@@ -19636,7 +19636,7 @@
     "email": "emp-00870@example.com",
     "current_role": "developer",
     "current_division": "cyber_tech",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "operations",
@@ -19659,7 +19659,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-07-10T09:58:11.744042Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-17T02:57:00.783146Z"
   },
   {
     "id": "EMP-00871",
@@ -49679,6 +49679,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-16T04:49:37.586274Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02367",
+    "full_name": "Rebecca Reynolds",
+    "email": "emp-02367@example.com",
+    "current_role": "customer",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "hr",
+        "started_at": "2026-12-17T02:57:00.783146Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-17T02:57:00.783146Z",
     "terminated_at": null
   }
 ]
