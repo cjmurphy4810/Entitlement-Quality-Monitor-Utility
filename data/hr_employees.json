@@ -49787,5 +49787,43 @@
     "manager_id": null,
     "hired_at": "2026-12-17T23:44:27.945822Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02372",
+    "full_name": "Michael Buchanan",
+    "email": "emp-02372@example.com",
+    "current_role": "business_analyst",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "tech_dev",
+        "started_at": "2026-12-18T03:33:00.652515Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-18T03:33:00.652515Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02373",
+    "full_name": "Lori Shaw",
+    "email": "emp-02373@example.com",
+    "current_role": "business_user",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "business_ops",
+        "started_at": "2026-12-18T03:33:00.652515Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-18T03:33:00.652515Z",
+    "terminated_at": null
   }
 ]
