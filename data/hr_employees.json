@@ -48375,7 +48375,7 @@
     "email": "emp-02297@example.com",
     "current_role": "business_analyst",
     "current_division": "tech_dev",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_analyst",
@@ -48386,7 +48386,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-11-21T09:01:45.756548Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-18T16:24:34.114088Z"
   },
   {
     "id": "EMP-02298",
@@ -49849,6 +49849,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-18T10:14:00.204424Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02375",
+    "full_name": "Anthony Woods",
+    "email": "emp-02375@example.com",
+    "current_role": "customer",
+    "current_division": "business_sales",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "business_sales",
+        "started_at": "2026-12-18T16:24:34.114088Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-18T16:24:34.114088Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02376",
+    "full_name": "Kelsey Davenport",
+    "email": "emp-02376@example.com",
+    "current_role": "customer",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "cyber_tech",
+        "started_at": "2026-12-18T16:24:34.114088Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-18T16:24:34.114088Z",
     "terminated_at": null
   }
 ]
