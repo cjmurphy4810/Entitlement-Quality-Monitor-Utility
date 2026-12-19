@@ -48126,14 +48126,20 @@
     "id": "EMP-02284",
     "full_name": "Julie Lee",
     "email": "emp-02284@example.com",
-    "current_role": "customer",
-    "current_division": "business_dev",
+    "current_role": "business_analyst",
+    "current_division": "business_sales",
     "status": "active",
     "role_history": [
       {
         "role": "customer",
         "division": "business_dev",
         "started_at": "2026-11-17T18:01:42.678468Z",
+        "ended_at": "2026-12-19T05:32:33.311354Z"
+      },
+      {
+        "role": "business_analyst",
+        "division": "business_sales",
+        "started_at": "2026-12-19T05:32:33.311354Z",
         "ended_at": null
       }
     ],
