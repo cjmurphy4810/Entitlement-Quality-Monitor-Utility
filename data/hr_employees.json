@@ -31591,7 +31591,7 @@
     "email": "emp-01443@example.com",
     "current_role": "developer",
     "current_division": "business_ops",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "developer",
@@ -31602,7 +31602,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-13T23:34:07.775898Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-19T19:36:35.474498Z"
   },
   {
     "id": "EMP-01444",
@@ -49981,6 +49981,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-19T15:58:42.273432Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02381",
+    "full_name": "Sarah Riley",
+    "email": "emp-02381@example.com",
+    "current_role": "operations",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "business_dev",
+        "started_at": "2026-12-19T19:36:35.474498Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-19T19:36:35.474498Z",
     "terminated_at": null
   }
 ]
