@@ -25983,14 +25983,20 @@
     "id": "EMP-01171",
     "full_name": "Daniel Moody",
     "email": "emp-01171@example.com",
-    "current_role": "business_analyst",
-    "current_division": "finance",
+    "current_role": "developer",
+    "current_division": "tech_ops",
     "status": "active",
     "role_history": [
       {
         "role": "business_analyst",
         "division": "finance",
         "started_at": "2026-07-30T10:17:41.201029Z",
+        "ended_at": "2026-12-19T00:01:29.604053Z"
+      },
+      {
+        "role": "developer",
+        "division": "tech_ops",
+        "started_at": "2026-12-19T00:01:29.604053Z",
         "ended_at": null
       }
     ],
@@ -49906,6 +49912,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-18T20:41:07.728765Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02378",
+    "full_name": "Dana Clark",
+    "email": "emp-02378@example.com",
+    "current_role": "developer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "tech_ops",
+        "started_at": "2026-12-19T00:01:29.604053Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-19T00:01:29.604053Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02379",
+    "full_name": "Samantha Hood",
+    "email": "emp-02379@example.com",
+    "current_role": "business_analyst",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "business_dev",
+        "started_at": "2026-12-19T00:01:29.604053Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-19T00:01:29.604053Z",
     "terminated_at": null
   }
 ]
