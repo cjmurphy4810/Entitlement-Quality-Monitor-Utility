@@ -50153,5 +50153,43 @@
     "manager_id": null,
     "hired_at": "2026-12-20T18:05:29.588353Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02390",
+    "full_name": "Pamela Hansen",
+    "email": "emp-02390@example.com",
+    "current_role": "operations",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "tech_ops",
+        "started_at": "2026-12-20T21:50:09.466055Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T21:50:09.466055Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02391",
+    "full_name": "Ryan Whitney",
+    "email": "emp-02391@example.com",
+    "current_role": "customer",
+    "current_division": "legal_compliance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "legal_compliance",
+        "started_at": "2026-12-20T21:50:09.466055Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T21:50:09.466055Z",
+    "terminated_at": null
   }
 ]
