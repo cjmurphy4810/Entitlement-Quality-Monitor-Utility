@@ -50039,5 +50039,24 @@
     "manager_id": null,
     "hired_at": "2026-12-19T22:41:50.156736Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02384",
+    "full_name": "Tonya Moore",
+    "email": "emp-02384@example.com",
+    "current_role": "developer",
+    "current_division": "legal_compliance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "legal_compliance",
+        "started_at": "2026-12-20T01:36:51.825150Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T01:36:51.825150Z",
+    "terminated_at": null
   }
 ]
