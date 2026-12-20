@@ -50058,5 +50058,24 @@
     "manager_id": null,
     "hired_at": "2026-12-20T01:36:51.825150Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02385",
+    "full_name": "Terry Willis",
+    "email": "emp-02385@example.com",
+    "current_role": "business_analyst",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "business_ops",
+        "started_at": "2026-12-20T07:28:29.636962Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T07:28:29.636962Z",
+    "terminated_at": null
   }
 ]
