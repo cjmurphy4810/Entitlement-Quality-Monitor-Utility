@@ -50115,5 +50115,43 @@
     "manager_id": null,
     "hired_at": "2026-12-20T13:38:57.513017Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02388",
+    "full_name": "Carla Horn",
+    "email": "emp-02388@example.com",
+    "current_role": "customer",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "tech_dev",
+        "started_at": "2026-12-20T18:05:29.588353Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T18:05:29.588353Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02389",
+    "full_name": "Richard Boyd",
+    "email": "emp-02389@example.com",
+    "current_role": "business_user",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "business_ops",
+        "started_at": "2026-12-20T18:05:29.588353Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T18:05:29.588353Z",
+    "terminated_at": null
   }
 ]
