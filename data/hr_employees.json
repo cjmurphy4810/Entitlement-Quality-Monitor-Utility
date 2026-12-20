@@ -37547,7 +37547,7 @@
     "email": "emp-01741@example.com",
     "current_role": "business_analyst",
     "current_division": "legal_compliance",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_analyst",
@@ -37558,7 +37558,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-22T18:56:01.724724Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-20T13:38:57.513017Z"
   },
   {
     "id": "EMP-01742",
@@ -50076,6 +50076,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-20T07:28:29.636962Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02386",
+    "full_name": "Carrie Miller",
+    "email": "emp-02386@example.com",
+    "current_role": "customer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "tech_ops",
+        "started_at": "2026-12-20T13:38:57.513017Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T13:38:57.513017Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02387",
+    "full_name": "Kevin Jones",
+    "email": "emp-02387@example.com",
+    "current_role": "business_user",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "hr",
+        "started_at": "2026-12-20T13:38:57.513017Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-20T13:38:57.513017Z",
     "terminated_at": null
   }
 ]
