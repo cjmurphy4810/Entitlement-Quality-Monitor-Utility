@@ -39142,14 +39142,20 @@
     "id": "EMP-01820",
     "full_name": "Timothy Lopez",
     "email": "emp-01820@example.com",
-    "current_role": "operations",
-    "current_division": "tech_dev",
+    "current_role": "developer",
+    "current_division": "hr",
     "status": "active",
     "role_history": [
       {
         "role": "operations",
         "division": "tech_dev",
         "started_at": "2026-08-25T16:27:49.134518Z",
+        "ended_at": "2026-12-21T23:12:17.863837Z"
+      },
+      {
+        "role": "developer",
+        "division": "hr",
+        "started_at": "2026-12-21T23:12:17.863837Z",
         "ended_at": null
       }
     ],
