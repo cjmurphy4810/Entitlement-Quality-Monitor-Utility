@@ -50191,5 +50191,24 @@
     "manager_id": null,
     "hired_at": "2026-12-20T21:50:09.466055Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02392",
+    "full_name": "Eric Stone",
+    "email": "emp-02392@example.com",
+    "current_role": "business_analyst",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "business_dev",
+        "started_at": "2026-12-21T06:43:19.232985Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-21T06:43:19.232985Z",
+    "terminated_at": null
   }
 ]
