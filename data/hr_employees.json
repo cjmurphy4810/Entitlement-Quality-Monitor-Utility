@@ -48583,7 +48583,7 @@
     "email": "emp-02307@example.com",
     "current_role": "business_analyst",
     "current_division": "business_dev",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "business_analyst",
@@ -48594,7 +48594,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-11-23T03:25:08.456231Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-21T16:30:01.187732Z"
   },
   {
     "id": "EMP-02308",
@@ -50209,6 +50209,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-21T06:43:19.232985Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02393",
+    "full_name": "Joshua Fox",
+    "email": "emp-02393@example.com",
+    "current_role": "business_analyst",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "hr",
+        "started_at": "2026-12-21T16:30:01.187732Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-21T16:30:01.187732Z",
     "terminated_at": null
   }
 ]

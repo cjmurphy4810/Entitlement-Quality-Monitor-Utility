@@ -283172,5 +283172,212 @@
     "workflow_state": "open",
     "workflow_history": [],
     "appian_case_id": null
+  },
+  {
+    "id": "VIO-11680",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-21T16:30:02.751325Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04745",
+    "explanation": "Employee role 'customer' not in entitlement.acceptable_roles ['operations'].",
+    "evidence": {
+      "employee_id": "EMP-01727",
+      "employee_role": "customer",
+      "entitlement_id": "ENT-00384",
+      "acceptable_roles": [
+        "operations"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11681",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-21T16:30:04.764837Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04744",
+    "explanation": "Employee division 'legal_compliance' does not match entitlement division 'tech_ops'.",
+    "evidence": {
+      "employee_id": "EMP-02201",
+      "employee_division": "legal_compliance",
+      "entitlement_id": "ENT-00026",
+      "entitlement_division": "tech_ops"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11682",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-21T16:30:04.765723Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04745",
+    "explanation": "Employee division 'finance' does not match entitlement division 'business_ops'.",
+    "evidence": {
+      "employee_id": "EMP-01727",
+      "employee_division": "finance",
+      "entitlement_id": "ENT-00384",
+      "entitlement_division": "business_ops"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11683",
+    "rule_id": "HR-03",
+    "rule_name": "Legacy entitlement after role change",
+    "severity": "high",
+    "detected_at": "2026-12-21T16:30:04.773217Z",
+    "target_type": "assignment",
+    "target_id": "ASN-01506",
+    "explanation": "Assignment was appropriate under prior role(s) but employee's current role is 'developer'. Last role change was 2026-11-21T09:01:45.756548+00:00.",
+    "evidence": {
+      "employee_id": "EMP-00155",
+      "current_role": "developer",
+      "prior_roles": [
+        "business_user",
+        "customer"
+      ],
+      "last_role_change_at": "2026-11-21T09:01:45.756548+00:00",
+      "granted_at": "2026-06-28T04:58:25.634304+00:00"
+    },
+    "recommended_action": "route_to_user_manager",
+    "suggested_fix": {
+      "_action": "delete_assignment",
+      "_note": "Manager should confirm before revocation."
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11684",
+    "rule_id": "HR-03",
+    "rule_name": "Legacy entitlement after role change",
+    "severity": "high",
+    "detected_at": "2026-12-21T16:30:04.780692Z",
+    "target_type": "assignment",
+    "target_id": "ASN-03912",
+    "explanation": "Assignment was appropriate under prior role(s) but employee's current role is 'developer'. Last role change was 2026-11-21T09:01:45.756548+00:00.",
+    "evidence": {
+      "employee_id": "EMP-00155",
+      "current_role": "developer",
+      "prior_roles": [
+        "business_user",
+        "customer"
+      ],
+      "last_role_change_at": "2026-11-21T09:01:45.756548+00:00",
+      "granted_at": "2026-09-15T02:56:47.606213+00:00"
+    },
+    "recommended_action": "route_to_user_manager",
+    "suggested_fix": {
+      "_action": "delete_assignment",
+      "_note": "Manager should confirm before revocation."
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11685",
+    "rule_id": "HR-03",
+    "rule_name": "Legacy entitlement after role change",
+    "severity": "high",
+    "detected_at": "2026-12-21T16:30:04.781320Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04275",
+    "explanation": "Assignment was appropriate under prior role(s) but employee's current role is 'developer'. Last role change was 2026-11-21T09:01:45.756548+00:00.",
+    "evidence": {
+      "employee_id": "EMP-00155",
+      "current_role": "developer",
+      "prior_roles": [
+        "business_user",
+        "customer"
+      ],
+      "last_role_change_at": "2026-11-21T09:01:45.756548+00:00",
+      "granted_at": "2026-10-17T23:16:08.173708+00:00"
+    },
+    "recommended_action": "route_to_user_manager",
+    "suggested_fix": {
+      "_action": "delete_assignment",
+      "_note": "Manager should confirm before revocation."
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11686",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-21T16:30:05.342698Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04745",
+    "explanation": "Terminated employee EMP-01727 (Brandon Howard) still holds active assignment ASN-04745.",
+    "evidence": {
+      "employee_id": "EMP-01727",
+      "terminated_at": "2026-10-26T05:41:43.670576+00:00",
+      "entitlement_id": "ENT-00384"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11687",
+    "rule_id": "TOX-02",
+    "rule_name": "Dev + Prod-Admin on same application",
+    "severity": "critical",
+    "detected_at": "2026-12-21T16:30:05.357596Z",
+    "target_type": "employee",
+    "target_id": "EMP-02201",
+    "explanation": "Employee holds both Developer Tier-1 and Operations Tier-1 access on resource RES-00008.",
+    "evidence": {
+      "resource_id": "RES-00008",
+      "developer_admin_entitlements": [
+        "ENT-00026"
+      ],
+      "operations_admin_entitlements": [
+        "ENT-00026"
+      ]
+    },
+    "recommended_action": "route_to_compliance",
+    "suggested_fix": {
+      "_action": "compliance_review",
+      "_choices": [
+        "revoke_developer_side",
+        "revoke_operations_side"
+      ]
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
   }
 ]
