@@ -4228,7 +4228,7 @@
     "email": "emp-00174@example.com",
     "current_role": "business_analyst",
     "current_division": "finance",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "customer",
@@ -4245,7 +4245,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-05-03T15:40:41.336574Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-22T11:54:43.181274Z"
   },
   {
     "id": "EMP-00175",
@@ -50253,6 +50253,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-22T04:01:21.767943Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02395",
+    "full_name": "Mark Stewart",
+    "email": "emp-02395@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2026-12-22T11:54:43.181274Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-22T11:54:43.181274Z",
     "terminated_at": null
   }
 ]
