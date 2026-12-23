@@ -49334,14 +49334,20 @@
     "id": "EMP-02346",
     "full_name": "Jamie Morris",
     "email": "emp-02346@example.com",
-    "current_role": "business_user",
-    "current_division": "hr",
+    "current_role": "customer",
+    "current_division": "tech_dev",
     "status": "active",
     "role_history": [
       {
         "role": "business_user",
         "division": "hr",
         "started_at": "2026-12-06T23:30:10.629289Z",
+        "ended_at": "2026-12-23T18:31:17.905971Z"
+      },
+      {
+        "role": "customer",
+        "division": "tech_dev",
+        "started_at": "2026-12-23T18:31:17.905971Z",
         "ended_at": null
       }
     ],
@@ -50354,6 +50360,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-23T11:42:47.820975Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02400",
+    "full_name": "Jonathan Obrien",
+    "email": "emp-02400@example.com",
+    "current_role": "developer",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "cyber_tech",
+        "started_at": "2026-12-23T18:31:17.905971Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-23T18:31:17.905971Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02401",
+    "full_name": "Sheri Williams",
+    "email": "emp-02401@example.com",
+    "current_role": "business_analyst",
+    "current_division": "legal_compliance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "legal_compliance",
+        "started_at": "2026-12-23T18:31:17.905971Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-23T18:31:17.905971Z",
     "terminated_at": null
   }
 ]
