@@ -34989,7 +34989,7 @@
     "email": "emp-01613@example.com",
     "current_role": "customer",
     "current_division": "finance",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "customer",
@@ -35000,7 +35000,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-18T21:45:19.336928Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-23T23:37:22.189343Z"
   },
   {
     "id": "EMP-01614",
@@ -50398,6 +50398,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-23T18:31:17.905971Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02402",
+    "full_name": "Emily Taylor",
+    "email": "emp-02402@example.com",
+    "current_role": "operations",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "tech_dev",
+        "started_at": "2026-12-23T23:37:22.189343Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-23T23:37:22.189343Z",
     "terminated_at": null
   }
 ]
