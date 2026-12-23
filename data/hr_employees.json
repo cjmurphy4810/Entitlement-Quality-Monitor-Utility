@@ -26771,14 +26771,20 @@
     "id": "EMP-01209",
     "full_name": "Andrew Avila",
     "email": "emp-01209@example.com",
-    "current_role": "operations",
-    "current_division": "business_dev",
+    "current_role": "business_user",
+    "current_division": "cyber_tech",
     "status": "active",
     "role_history": [
       {
         "role": "operations",
         "division": "business_dev",
         "started_at": "2026-08-01T20:24:32.566914Z",
+        "ended_at": "2026-12-23T04:21:57.512940Z"
+      },
+      {
+        "role": "business_user",
+        "division": "cyber_tech",
+        "started_at": "2026-12-23T04:21:57.512940Z",
         "ended_at": null
       }
     ],
@@ -50272,6 +50278,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-22T11:54:43.181274Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02396",
+    "full_name": "Timothy Stanley",
+    "email": "emp-02396@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2026-12-23T04:21:57.512940Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-23T04:21:57.512940Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02397",
+    "full_name": "Jackson Watson",
+    "email": "emp-02397@example.com",
+    "current_role": "customer",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "cyber_tech",
+        "started_at": "2026-12-23T04:21:57.512940Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-23T04:21:57.512940Z",
     "terminated_at": null
   }
 ]
