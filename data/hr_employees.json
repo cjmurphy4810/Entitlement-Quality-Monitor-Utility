@@ -50418,5 +50418,43 @@
     "manager_id": null,
     "hired_at": "2026-12-23T23:37:22.189343Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02403",
+    "full_name": "Nancy Harris",
+    "email": "emp-02403@example.com",
+    "current_role": "operations",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "tech_dev",
+        "started_at": "2026-12-24T04:29:35.359794Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-24T04:29:35.359794Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02404",
+    "full_name": "Kyle Wagner",
+    "email": "emp-02404@example.com",
+    "current_role": "operations",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "tech_ops",
+        "started_at": "2026-12-24T04:29:35.359794Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-24T04:29:35.359794Z",
+    "terminated_at": null
   }
 ]
