@@ -284507,5 +284507,141 @@
     "workflow_state": "open",
     "workflow_history": [],
     "appian_case_id": null
+  },
+  {
+    "id": "VIO-11735",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-24T11:51:23.642435Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04764",
+    "explanation": "Employee role 'business_analyst' not in entitlement.acceptable_roles ['customer'].",
+    "evidence": {
+      "employee_id": "EMP-00729",
+      "employee_role": "business_analyst",
+      "entitlement_id": "ENT-00666",
+      "acceptable_roles": [
+        "customer"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11736",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-24T11:51:25.721793Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04764",
+    "explanation": "Employee division 'tech_dev' does not match entitlement division 'finance'.",
+    "evidence": {
+      "employee_id": "EMP-00729",
+      "employee_division": "tech_dev",
+      "entitlement_id": "ENT-00666",
+      "entitlement_division": "finance"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11737",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-24T11:51:26.215860Z",
+    "target_type": "assignment",
+    "target_id": "ASN-03940",
+    "explanation": "Terminated employee EMP-00871 (Shelly Goodman MD) still holds active assignment ASN-03940.",
+    "evidence": {
+      "employee_id": "EMP-00871",
+      "terminated_at": "2026-12-24T11:51:22.072100+00:00",
+      "entitlement_id": "ENT-00014"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11738",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-24T11:51:26.237003Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04056",
+    "explanation": "Terminated employee EMP-00871 (Shelly Goodman MD) still holds active assignment ASN-04056.",
+    "evidence": {
+      "employee_id": "EMP-00871",
+      "terminated_at": "2026-12-24T11:51:22.072100+00:00",
+      "entitlement_id": "ENT-00410"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11739",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-24T11:51:26.267320Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04277",
+    "explanation": "Terminated employee EMP-00871 (Shelly Goodman MD) still holds active assignment ASN-04277.",
+    "evidence": {
+      "employee_id": "EMP-00871",
+      "terminated_at": "2026-12-24T11:51:22.072100+00:00",
+      "entitlement_id": "ENT-00154"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11740",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-24T11:51:26.336173Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04764",
+    "explanation": "Terminated employee EMP-00729 (Dawn Holt) still holds active assignment ASN-04764.",
+    "evidence": {
+      "employee_id": "EMP-00729",
+      "terminated_at": "2026-07-20T23:51:48.732186+00:00",
+      "entitlement_id": "ENT-00666"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
   }
 ]
