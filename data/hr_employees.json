@@ -50563,5 +50563,43 @@
     "manager_id": null,
     "hired_at": "2026-12-25T17:28:00.993684Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02410",
+    "full_name": "Dr. Tim Erickson",
+    "email": "emp-02410@example.com",
+    "current_role": "business_analyst",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "business_ops",
+        "started_at": "2026-12-25T22:04:01.717080Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-25T22:04:01.717080Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02411",
+    "full_name": "Darrell Wyatt",
+    "email": "emp-02411@example.com",
+    "current_role": "business_analyst",
+    "current_division": "finance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "finance",
+        "started_at": "2026-12-25T22:04:01.717080Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-25T22:04:01.717080Z",
+    "terminated_at": null
   }
 ]
