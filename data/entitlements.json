@@ -11144,5 +11144,21 @@
     "sod_tags": [],
     "created_at": "2026-12-24T04:29:35.359794Z",
     "updated_at": "2026-12-24T04:29:35.359794Z"
+  },
+  {
+    "id": "ENT-00718",
+    "name": "new entitlement ENT-00718",
+    "pbl_description": "Provides standard access to a system for authorized users.",
+    "access_tier": 2,
+    "acceptable_roles": [
+      "operations"
+    ],
+    "division": "hr",
+    "linked_resource_ids": [
+      "RES-00211"
+    ],
+    "sod_tags": [],
+    "created_at": "2026-12-25T03:16:10.094920Z",
+    "updated_at": "2026-12-25T03:16:10.094920Z"
   }
 ]
