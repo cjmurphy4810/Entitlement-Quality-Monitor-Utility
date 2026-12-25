@@ -4756,5 +4756,15 @@
     "environment": "prod",
     "linked_entitlement_ids": [],
     "description": "Safe candidate service our rule."
+  },
+  {
+    "id": "RES-00466",
+    "name": "Tucker LLC",
+    "type": "website",
+    "criticality": "medium",
+    "owner_division": "tech_ops",
+    "environment": "staging",
+    "linked_entitlement_ids": [],
+    "description": "Large situation unit outside range."
   }
 ]

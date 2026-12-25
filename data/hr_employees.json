@@ -50544,5 +50544,24 @@
     "manager_id": null,
     "hired_at": "2026-12-24T23:08:58.265628Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02409",
+    "full_name": "Stephen King",
+    "email": "emp-02409@example.com",
+    "current_role": "business_user",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "business_ops",
+        "started_at": "2026-12-25T17:28:00.993684Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-25T17:28:00.993684Z",
+    "terminated_at": null
   }
 ]
