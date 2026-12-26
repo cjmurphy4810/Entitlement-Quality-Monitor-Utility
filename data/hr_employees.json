@@ -31499,14 +31499,20 @@
     "id": "EMP-01437",
     "full_name": "Carol Adams",
     "email": "emp-01437@example.com",
-    "current_role": "developer",
-    "current_division": "tech_ops",
+    "current_role": "business_analyst",
+    "current_division": "tech_dev",
     "status": "active",
     "role_history": [
       {
         "role": "developer",
         "division": "tech_ops",
         "started_at": "2026-08-13T18:25:56.260826Z",
+        "ended_at": "2026-12-26T23:17:16.482083Z"
+      },
+      {
+        "role": "business_analyst",
+        "division": "tech_dev",
+        "started_at": "2026-12-26T23:17:16.482083Z",
         "ended_at": null
       }
     ],
@@ -50694,6 +50700,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-26T08:55:51.188855Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02416",
+    "full_name": "Kenneth Lang",
+    "email": "emp-02416@example.com",
+    "current_role": "developer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "tech_ops",
+        "started_at": "2026-12-26T23:17:16.482083Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-26T23:17:16.482083Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02417",
+    "full_name": "Dawn Patterson",
+    "email": "emp-02417@example.com",
+    "current_role": "business_analyst",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "tech_dev",
+        "started_at": "2026-12-26T23:17:16.482083Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-26T23:17:16.482083Z",
     "terminated_at": null
   }
 ]
