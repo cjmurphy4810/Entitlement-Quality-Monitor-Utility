@@ -40645,14 +40645,20 @@
     "id": "EMP-01895",
     "full_name": "Jacob Reyes",
     "email": "emp-01895@example.com",
-    "current_role": "business_analyst",
-    "current_division": "tech_ops",
+    "current_role": "developer",
+    "current_division": "hr",
     "status": "active",
     "role_history": [
       {
         "role": "business_analyst",
         "division": "tech_ops",
         "started_at": "2026-09-06T04:57:42.920488Z",
+        "ended_at": "2026-12-26T15:28:50.174943Z"
+      },
+      {
+        "role": "developer",
+        "division": "hr",
+        "started_at": "2026-12-26T15:28:50.174943Z",
         "ended_at": null
       }
     ],
