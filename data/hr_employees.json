@@ -25624,7 +25624,7 @@
     "email": "emp-01152@example.com",
     "current_role": "operations",
     "current_division": "business_sales",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "operations",
@@ -25635,7 +25635,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-07-28T18:12:33.002580Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-26T08:55:51.188855Z"
   },
   {
     "id": "EMP-01153",
@@ -45592,14 +45592,20 @@
     "id": "EMP-02150",
     "full_name": "Angela Stevens",
     "email": "emp-02150@example.com",
-    "current_role": "operations",
-    "current_division": "cyber_tech",
+    "current_role": "business_user",
+    "current_division": "business_ops",
     "status": "active",
     "role_history": [
       {
         "role": "operations",
         "division": "cyber_tech",
         "started_at": "2026-10-17T23:16:08.173708Z",
+        "ended_at": "2026-12-26T08:55:51.188855Z"
+      },
+      {
+        "role": "business_user",
+        "division": "business_ops",
+        "started_at": "2026-12-26T08:55:51.188855Z",
         "ended_at": null
       }
     ],
@@ -50644,6 +50650,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-26T02:29:17.727388Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02414",
+    "full_name": "Emily Buchanan",
+    "email": "emp-02414@example.com",
+    "current_role": "developer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "tech_ops",
+        "started_at": "2026-12-26T08:55:51.188855Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-26T08:55:51.188855Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02415",
+    "full_name": "Angela Johnson",
+    "email": "emp-02415@example.com",
+    "current_role": "business_analyst",
+    "current_division": "legal_compliance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "legal_compliance",
+        "started_at": "2026-12-26T08:55:51.188855Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-26T08:55:51.188855Z",
     "terminated_at": null
   }
 ]

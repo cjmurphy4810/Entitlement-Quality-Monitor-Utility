@@ -285084,5 +285084,169 @@
     "workflow_state": "open",
     "workflow_history": [],
     "appian_case_id": null
+  },
+  {
+    "id": "VIO-11759",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-26T08:55:53.413937Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04774",
+    "explanation": "Employee role 'business_analyst' not in entitlement.acceptable_roles ['customer'].",
+    "evidence": {
+      "employee_id": "EMP-00237",
+      "employee_role": "business_analyst",
+      "entitlement_id": "ENT-00615",
+      "acceptable_roles": [
+        "customer"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11760",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-26T08:55:53.415107Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04775",
+    "explanation": "Employee role 'business_analyst' not in entitlement.acceptable_roles ['business_user'].",
+    "evidence": {
+      "employee_id": "EMP-01498",
+      "employee_role": "business_analyst",
+      "entitlement_id": "ENT-00145",
+      "acceptable_roles": [
+        "business_user"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11761",
+    "rule_id": "HR-01",
+    "rule_name": "Role mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-26T08:55:53.416280Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04776",
+    "explanation": "Employee role 'operations' not in entitlement.acceptable_roles ['developer'].",
+    "evidence": {
+      "employee_id": "EMP-00607",
+      "employee_role": "operations",
+      "entitlement_id": "ENT-00473",
+      "acceptable_roles": [
+        "developer"
+      ]
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11762",
+    "rule_id": "HR-02",
+    "rule_name": "Division mismatch",
+    "severity": "medium",
+    "detected_at": "2026-12-26T08:55:56.503817Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04774",
+    "explanation": "Employee division 'cyber_tech' does not match entitlement division 'tech_dev'.",
+    "evidence": {
+      "employee_id": "EMP-00237",
+      "employee_division": "cyber_tech",
+      "entitlement_id": "ENT-00615",
+      "entitlement_division": "tech_dev"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11763",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-26T08:55:56.941482Z",
+    "target_type": "assignment",
+    "target_id": "ASN-02693",
+    "explanation": "Terminated employee EMP-01152 (Jasmin Forbes) still holds active assignment ASN-02693.",
+    "evidence": {
+      "employee_id": "EMP-01152",
+      "terminated_at": "2026-12-26T08:55:51.188855+00:00",
+      "entitlement_id": "ENT-00122"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11764",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-26T08:55:57.382796Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04675",
+    "explanation": "Terminated employee EMP-01152 (Jasmin Forbes) still holds active assignment ASN-04675.",
+    "evidence": {
+      "employee_id": "EMP-01152",
+      "terminated_at": "2026-12-26T08:55:51.188855+00:00",
+      "entitlement_id": "ENT-00694"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
+  },
+  {
+    "id": "VIO-11765",
+    "rule_id": "HR-04",
+    "rule_name": "Terminated user holds active assignment",
+    "severity": "critical",
+    "detected_at": "2026-12-26T08:55:57.401767Z",
+    "target_type": "assignment",
+    "target_id": "ASN-04774",
+    "explanation": "Terminated employee EMP-00237 (Jaime Edwards) still holds active assignment ASN-04774.",
+    "evidence": {
+      "employee_id": "EMP-00237",
+      "terminated_at": "2026-05-24T06:32:14.628193+00:00",
+      "entitlement_id": "ENT-00615"
+    },
+    "recommended_action": "auto_revoke_assignment",
+    "suggested_fix": {
+      "_action": "delete_assignment"
+    },
+    "workflow_state": "open",
+    "workflow_history": [],
+    "appian_case_id": null
   }
 ]
