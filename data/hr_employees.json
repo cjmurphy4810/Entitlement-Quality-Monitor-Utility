@@ -46844,14 +46844,20 @@
     "id": "EMP-02214",
     "full_name": "Mr. Christopher Montoya",
     "email": "emp-02214@example.com",
-    "current_role": "customer",
-    "current_division": "business_ops",
+    "current_role": "operations",
+    "current_division": "finance",
     "status": "active",
     "role_history": [
       {
         "role": "customer",
         "division": "business_ops",
         "started_at": "2026-10-27T18:50:21.087495Z",
+        "ended_at": "2026-12-27T02:42:07.675619Z"
+      },
+      {
+        "role": "operations",
+        "division": "finance",
+        "started_at": "2026-12-27T02:42:07.675619Z",
         "ended_at": null
       }
     ],
@@ -50738,6 +50744,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-26T23:17:16.482083Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02418",
+    "full_name": "Renee Stewart",
+    "email": "emp-02418@example.com",
+    "current_role": "customer",
+    "current_division": "legal_compliance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "legal_compliance",
+        "started_at": "2026-12-27T02:42:07.675619Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-27T02:42:07.675619Z",
     "terminated_at": null
   }
 ]
