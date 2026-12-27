@@ -11208,5 +11208,19 @@
     "sod_tags": [],
     "created_at": "2026-12-27T09:43:12.118772Z",
     "updated_at": "2026-12-27T09:43:12.118772Z"
+  },
+  {
+    "id": "ENT-00722",
+    "name": "new entitlement ENT-00722",
+    "pbl_description": "Provides standard access to a system for authorized users.",
+    "access_tier": 3,
+    "acceptable_roles": [
+      "operations"
+    ],
+    "division": "finance",
+    "linked_resource_ids": [],
+    "sod_tags": [],
+    "created_at": "2026-12-27T16:45:37.401881Z",
+    "updated_at": "2026-12-27T16:45:37.401881Z"
   }
 ]
