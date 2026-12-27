@@ -34588,14 +34588,20 @@
     "id": "EMP-01592",
     "full_name": "Julie Peterson",
     "email": "emp-01592@example.com",
-    "current_role": "business_user",
-    "current_division": "business_sales",
+    "current_role": "operations",
+    "current_division": "business_dev",
     "status": "active",
     "role_history": [
       {
         "role": "business_user",
         "division": "business_sales",
         "started_at": "2026-08-18T11:18:55.166942Z",
+        "ended_at": "2026-12-27T09:43:12.118772Z"
+      },
+      {
+        "role": "operations",
+        "division": "business_dev",
+        "started_at": "2026-12-27T09:43:12.118772Z",
         "ended_at": null
       }
     ],
@@ -39218,7 +39224,7 @@
     "email": "emp-01822@example.com",
     "current_role": "developer",
     "current_division": "legal_compliance",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "developer",
@@ -39229,7 +39235,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-25T17:04:47.083701Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-27T09:43:12.118772Z"
   },
   {
     "id": "EMP-01823",
@@ -50763,6 +50769,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-27T02:42:07.675619Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02419",
+    "full_name": "Ryan Robinson",
+    "email": "emp-02419@example.com",
+    "current_role": "customer",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "business_ops",
+        "started_at": "2026-12-27T09:43:12.118772Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-27T09:43:12.118772Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02420",
+    "full_name": "Julie Bailey",
+    "email": "emp-02420@example.com",
+    "current_role": "business_analyst",
+    "current_division": "business_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "business_ops",
+        "started_at": "2026-12-27T09:43:12.118772Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-27T09:43:12.118772Z",
     "terminated_at": null
   }
 ]
