@@ -50808,5 +50808,43 @@
     "manager_id": null,
     "hired_at": "2026-12-27T09:43:12.118772Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02421",
+    "full_name": "Lisa Watkins",
+    "email": "emp-02421@example.com",
+    "current_role": "customer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "tech_ops",
+        "started_at": "2026-12-27T21:13:27.516762Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-27T21:13:27.516762Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02422",
+    "full_name": "Edward Evans",
+    "email": "emp-02422@example.com",
+    "current_role": "customer",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "hr",
+        "started_at": "2026-12-27T21:13:27.516762Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-27T21:13:27.516762Z",
+    "terminated_at": null
   }
 ]

@@ -11222,5 +11222,21 @@
     "sod_tags": [],
     "created_at": "2026-12-27T16:45:37.401881Z",
     "updated_at": "2026-12-27T16:45:37.401881Z"
+  },
+  {
+    "id": "ENT-00723",
+    "name": "new entitlement ENT-00723",
+    "pbl_description": "Provides standard access to a system for authorized users.",
+    "access_tier": 2,
+    "acceptable_roles": [
+      "business_user"
+    ],
+    "division": "legal_compliance",
+    "linked_resource_ids": [
+      "RES-00465"
+    ],
+    "sod_tags": [],
+    "created_at": "2026-12-27T21:13:27.516762Z",
+    "updated_at": "2026-12-27T21:13:27.516762Z"
   }
 ]
