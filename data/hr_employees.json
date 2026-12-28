@@ -36736,14 +36736,20 @@
     "id": "EMP-01700",
     "full_name": "Vanessa Mcgrath",
     "email": "emp-01700@example.com",
-    "current_role": "customer",
-    "current_division": "tech_dev",
+    "current_role": "developer",
+    "current_division": "business_sales",
     "status": "active",
     "role_history": [
       {
         "role": "customer",
         "division": "tech_dev",
         "started_at": "2026-08-21T17:54:09.134829Z",
+        "ended_at": "2026-12-28T08:36:07.247061Z"
+      },
+      {
+        "role": "developer",
+        "division": "business_sales",
+        "started_at": "2026-12-28T08:36:07.247061Z",
         "ended_at": null
       }
     ],
@@ -50889,6 +50895,25 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-28T01:27:16.600043Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02425",
+    "full_name": "Robert Rose",
+    "email": "emp-02425@example.com",
+    "current_role": "business_analyst",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "cyber_tech",
+        "started_at": "2026-12-28T08:36:07.247061Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-28T08:36:07.247061Z",
     "terminated_at": null
   }
 ]
