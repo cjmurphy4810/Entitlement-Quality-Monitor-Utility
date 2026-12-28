@@ -10027,14 +10027,20 @@
     "id": "EMP-00431",
     "full_name": "Mr. Richard Torres DDS",
     "email": "emp-00431@example.com",
-    "current_role": "business_user",
-    "current_division": "business_sales",
+    "current_role": "business_analyst",
+    "current_division": "business_dev",
     "status": "active",
     "role_history": [
       {
         "role": "business_user",
         "division": "business_sales",
         "started_at": "2026-05-23T11:40:19.361697Z",
+        "ended_at": "2026-12-28T01:27:16.600043Z"
+      },
+      {
+        "role": "business_analyst",
+        "division": "business_dev",
+        "started_at": "2026-12-28T01:27:16.600043Z",
         "ended_at": null
       }
     ],
@@ -40874,7 +40880,7 @@
     "email": "emp-01906@example.com",
     "current_role": "operations",
     "current_division": "business_dev",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "operations",
@@ -40885,7 +40891,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-09-07T11:16:39.483412Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-28T01:27:16.600043Z"
   },
   {
     "id": "EMP-01907",
@@ -50845,6 +50851,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-27T21:13:27.516762Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02423",
+    "full_name": "Gina Williams",
+    "email": "emp-02423@example.com",
+    "current_role": "customer",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "business_dev",
+        "started_at": "2026-12-28T01:27:16.600043Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-28T01:27:16.600043Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02424",
+    "full_name": "Sabrina Marquez",
+    "email": "emp-02424@example.com",
+    "current_role": "customer",
+    "current_division": "business_sales",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "business_sales",
+        "started_at": "2026-12-28T01:27:16.600043Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-28T01:27:16.600043Z",
     "terminated_at": null
   }
 ]
