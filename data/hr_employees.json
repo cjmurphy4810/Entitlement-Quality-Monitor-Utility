@@ -38921,7 +38921,7 @@
     "email": "emp-01807@example.com",
     "current_role": "developer",
     "current_division": "hr",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "developer",
@@ -38932,7 +38932,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-24T20:21:22.938068Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-28T19:39:36.184438Z"
   },
   {
     "id": "EMP-01808",
@@ -50084,14 +50084,20 @@
     "id": "EMP-02382",
     "full_name": "James Weaver",
     "email": "emp-02382@example.com",
-    "current_role": "developer",
-    "current_division": "business_sales",
+    "current_role": "operations",
+    "current_division": "tech_dev",
     "status": "active",
     "role_history": [
       {
         "role": "developer",
         "division": "business_sales",
         "started_at": "2026-12-19T22:41:50.156736Z",
+        "ended_at": "2026-12-28T19:39:36.184438Z"
+      },
+      {
+        "role": "operations",
+        "division": "tech_dev",
+        "started_at": "2026-12-28T19:39:36.184438Z",
         "ended_at": null
       }
     ],
