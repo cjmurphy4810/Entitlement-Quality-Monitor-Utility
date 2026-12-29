@@ -50959,5 +50959,24 @@
     "manager_id": null,
     "hired_at": "2026-12-29T10:19:20.412283Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02428",
+    "full_name": "Brandon Campbell",
+    "email": "emp-02428@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2026-12-29T18:11:39.285515Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-29T18:11:39.285515Z",
+    "terminated_at": null
   }
 ]
