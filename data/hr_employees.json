@@ -43138,7 +43138,7 @@
     "email": "emp-02022@example.com",
     "current_role": "developer",
     "current_division": "finance",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "developer",
@@ -43149,7 +43149,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-09-23T17:38:06.096728Z",
-    "terminated_at": null
+    "terminated_at": "2026-12-29T10:19:20.412283Z"
   },
   {
     "id": "EMP-02023",
@@ -50920,6 +50920,44 @@
     ],
     "manager_id": null,
     "hired_at": "2026-12-28T08:36:07.247061Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02426",
+    "full_name": "Jeffery Stone",
+    "email": "emp-02426@example.com",
+    "current_role": "developer",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "cyber_tech",
+        "started_at": "2026-12-29T10:19:20.412283Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-29T10:19:20.412283Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02427",
+    "full_name": "Crystal Matthews",
+    "email": "emp-02427@example.com",
+    "current_role": "operations",
+    "current_division": "finance",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "operations",
+        "division": "finance",
+        "started_at": "2026-12-29T10:19:20.412283Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-29T10:19:20.412283Z",
     "terminated_at": null
   }
 ]
