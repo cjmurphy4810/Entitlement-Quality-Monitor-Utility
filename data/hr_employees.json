@@ -50978,5 +50978,43 @@
     "manager_id": null,
     "hired_at": "2026-12-29T18:11:39.285515Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02429",
+    "full_name": "Krystal Jones",
+    "email": "emp-02429@example.com",
+    "current_role": "business_user",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "cyber_tech",
+        "started_at": "2026-12-29T23:49:52.185209Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-29T23:49:52.185209Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02430",
+    "full_name": "Anna Carter",
+    "email": "emp-02430@example.com",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2026-12-29T23:49:52.185209Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-29T23:49:52.185209Z",
+    "terminated_at": null
   }
 ]
