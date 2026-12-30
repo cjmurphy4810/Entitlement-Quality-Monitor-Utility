@@ -51016,5 +51016,24 @@
     "manager_id": null,
     "hired_at": "2026-12-29T23:49:52.185209Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02431",
+    "full_name": "Colleen Griffin",
+    "email": "emp-02431@example.com",
+    "current_role": "developer",
+    "current_division": "business_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "business_dev",
+        "started_at": "2026-12-30T04:31:20.543143Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-30T04:31:20.543143Z",
+    "terminated_at": null
   }
 ]
