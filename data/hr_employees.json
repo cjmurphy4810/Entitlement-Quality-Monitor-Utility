@@ -51035,5 +51035,24 @@
     "manager_id": null,
     "hired_at": "2026-12-30T04:31:20.543143Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02432",
+    "full_name": "Julie Underwood",
+    "email": "emp-02432@example.com",
+    "current_role": "developer",
+    "current_division": "business_sales",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "business_sales",
+        "started_at": "2026-12-30T12:28:36.469279Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-30T12:28:36.469279Z",
+    "terminated_at": null
   }
 ]
