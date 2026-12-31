@@ -11270,5 +11270,21 @@
     "sod_tags": [],
     "created_at": "2026-12-30T04:31:20.543143Z",
     "updated_at": "2026-12-30T04:31:20.543143Z"
+  },
+  {
+    "id": "ENT-00726",
+    "name": "new entitlement ENT-00726",
+    "pbl_description": "Lets the user do things in the system.",
+    "access_tier": 1,
+    "acceptable_roles": [
+      "developer"
+    ],
+    "division": "finance",
+    "linked_resource_ids": [
+      "RES-00211"
+    ],
+    "sod_tags": [],
+    "created_at": "2026-12-31T15:54:54.035542Z",
+    "updated_at": "2026-12-31T15:54:54.035542Z"
   }
 ]

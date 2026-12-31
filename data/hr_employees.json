@@ -51085,5 +51085,43 @@
     "manager_id": null,
     "hired_at": "2026-12-31T07:36:27.470851Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02434",
+    "full_name": "Jordan Liu",
+    "email": "emp-02434@example.com",
+    "current_role": "business_user",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_user",
+        "division": "hr",
+        "started_at": "2026-12-31T15:54:54.035542Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-31T15:54:54.035542Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02435",
+    "full_name": "Amanda Mays",
+    "email": "emp-02435@example.com",
+    "current_role": "customer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "tech_ops",
+        "started_at": "2026-12-31T15:54:54.035542Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2026-12-31T15:54:54.035542Z",
+    "terminated_at": null
   }
 ]
