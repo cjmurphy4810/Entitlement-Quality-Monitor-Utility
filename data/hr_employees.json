@@ -39335,14 +39335,20 @@
     "id": "EMP-01827",
     "full_name": "Lisa Flores",
     "email": "emp-01827@example.com",
-    "current_role": "business_analyst",
-    "current_division": "business_sales",
+    "current_role": "developer",
+    "current_division": "hr",
     "status": "active",
     "role_history": [
       {
         "role": "business_analyst",
         "division": "business_sales",
         "started_at": "2026-08-25T19:53:33.549248Z",
+        "ended_at": "2026-12-31T21:40:22.835801Z"
+      },
+      {
+        "role": "developer",
+        "division": "hr",
+        "started_at": "2026-12-31T21:40:22.835801Z",
         "ended_at": null
       }
     ],
