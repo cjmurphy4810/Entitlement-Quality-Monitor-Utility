@@ -51179,5 +51179,24 @@
     "manager_id": null,
     "hired_at": "2027-01-01T09:58:57.143041Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02438",
+    "full_name": "Monica Bonilla",
+    "email": "emp-02438@example.com",
+    "current_role": "developer",
+    "current_division": "hr",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "hr",
+        "started_at": "2027-01-01T23:22:24.940372Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2027-01-01T23:22:24.940372Z",
+    "terminated_at": null
   }
 ]
