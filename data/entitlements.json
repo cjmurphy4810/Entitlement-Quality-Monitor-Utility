@@ -11286,5 +11286,21 @@
     "sod_tags": [],
     "created_at": "2026-12-31T15:54:54.035542Z",
     "updated_at": "2026-12-31T15:54:54.035542Z"
+  },
+  {
+    "id": "ENT-00727",
+    "name": "new entitlement ENT-00727",
+    "pbl_description": "Provides standard access to a system for authorized users.",
+    "access_tier": 3,
+    "acceptable_roles": [
+      "developer"
+    ],
+    "division": "cyber_tech",
+    "linked_resource_ids": [
+      "RES-00252"
+    ],
+    "sod_tags": [],
+    "created_at": "2027-01-01T02:21:20.114132Z",
+    "updated_at": "2027-01-01T02:21:20.114132Z"
   }
 ]
