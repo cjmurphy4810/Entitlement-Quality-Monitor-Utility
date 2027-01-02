@@ -51198,5 +51198,43 @@
     "manager_id": null,
     "hired_at": "2027-01-01T23:22:24.940372Z",
     "terminated_at": null
+  },
+  {
+    "id": "EMP-02439",
+    "full_name": "Tanya Roach",
+    "email": "emp-02439@example.com",
+    "current_role": "customer",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "customer",
+        "division": "tech_ops",
+        "started_at": "2027-01-02T03:35:05.344713Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2027-01-02T03:35:05.344713Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02440",
+    "full_name": "Richard Robertson",
+    "email": "emp-02440@example.com",
+    "current_role": "business_analyst",
+    "current_division": "tech_dev",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "tech_dev",
+        "started_at": "2027-01-02T03:35:05.344713Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2027-01-02T03:35:05.344713Z",
+    "terminated_at": null
   }
 ]
