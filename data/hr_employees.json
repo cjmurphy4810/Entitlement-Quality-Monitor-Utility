@@ -40371,14 +40371,20 @@
     "id": "EMP-01879",
     "full_name": "Hannah Caldwell",
     "email": "emp-01879@example.com",
-    "current_role": "customer",
-    "current_division": "finance",
+    "current_role": "developer",
+    "current_division": "business_sales",
     "status": "active",
     "role_history": [
       {
         "role": "customer",
         "division": "finance",
         "started_at": "2026-09-03T20:00:16.065036Z",
+        "ended_at": "2027-01-02T11:00:37.365929Z"
+      },
+      {
+        "role": "developer",
+        "division": "business_sales",
+        "started_at": "2027-01-02T11:00:37.365929Z",
         "ended_at": null
       }
     ],
@@ -51235,6 +51241,44 @@
     ],
     "manager_id": null,
     "hired_at": "2027-01-02T03:35:05.344713Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02441",
+    "full_name": "Angel Medina",
+    "email": "emp-02441@example.com",
+    "current_role": "business_analyst",
+    "current_division": "tech_ops",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "business_analyst",
+        "division": "tech_ops",
+        "started_at": "2027-01-02T11:00:37.365929Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2027-01-02T11:00:37.365929Z",
+    "terminated_at": null
+  },
+  {
+    "id": "EMP-02442",
+    "full_name": "Christopher Solis",
+    "email": "emp-02442@example.com",
+    "current_role": "developer",
+    "current_division": "cyber_tech",
+    "status": "active",
+    "role_history": [
+      {
+        "role": "developer",
+        "division": "cyber_tech",
+        "started_at": "2027-01-02T11:00:37.365929Z",
+        "ended_at": null
+      }
+    ],
+    "manager_id": null,
+    "hired_at": "2027-01-02T11:00:37.365929Z",
     "terminated_at": null
   }
 ]
