@@ -23919,14 +23919,20 @@
     "id": "EMP-01069",
     "full_name": "Angela Humphrey",
     "email": "emp-01069@example.com",
-    "current_role": "customer",
-    "current_division": "business_sales",
+    "current_role": "business_user",
+    "current_division": "tech_dev",
     "status": "active",
     "role_history": [
       {
         "role": "customer",
         "division": "business_sales",
         "started_at": "2026-07-22T16:21:22.709523Z",
+        "ended_at": "2027-01-02T17:29:00.125433Z"
+      },
+      {
+        "role": "business_user",
+        "division": "tech_dev",
+        "started_at": "2027-01-02T17:29:00.125433Z",
         "ended_at": null
       }
     ],
@@ -36296,7 +36302,7 @@
     "email": "emp-01678@example.com",
     "current_role": "developer",
     "current_division": "business_ops",
-    "status": "active",
+    "status": "terminated",
     "role_history": [
       {
         "role": "developer",
@@ -36307,7 +36313,7 @@
     ],
     "manager_id": null,
     "hired_at": "2026-08-21T02:20:16.409487Z",
-    "terminated_at": null
+    "terminated_at": "2027-01-02T17:29:00.125433Z"
   },
   {
     "id": "EMP-01679",

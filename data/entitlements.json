@@ -11348,5 +11348,21 @@
     "sod_tags": [],
     "created_at": "2027-01-02T11:00:37.365929Z",
     "updated_at": "2027-01-02T11:00:37.365929Z"
+  },
+  {
+    "id": "ENT-00731",
+    "name": "new entitlement ENT-00731",
+    "pbl_description": "Provides standard access to a system for authorized users.",
+    "access_tier": 3,
+    "acceptable_roles": [
+      "customer"
+    ],
+    "division": "tech_dev",
+    "linked_resource_ids": [
+      "RES-00247"
+    ],
+    "sod_tags": [],
+    "created_at": "2027-01-02T17:29:00.125433Z",
+    "updated_at": "2027-01-02T17:29:00.125433Z"
   }
 ]
